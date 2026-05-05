@@ -1,0 +1,15 @@
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\bin\Debug\net10.0\access_control_fsm.json
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\bin\Debug\net10.0\task2.exe
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\bin\Debug\net10.0\task2.deps.json
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\bin\Debug\net10.0\task2.runtimeconfig.json
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\bin\Debug\net10.0\task2.dll
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\bin\Debug\net10.0\task2.pdb
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\obj\Debug\net10.0\task2.GeneratedMSBuildEditorConfig.editorconfig
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\obj\Debug\net10.0\task2.AssemblyInfoInputs.cache
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\obj\Debug\net10.0\task2.AssemblyInfo.cs
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\obj\Debug\net10.0\task2.csproj.CoreCompileInputs.cache
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\obj\Debug\net10.0\task2.dll
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\obj\Debug\net10.0\refint\task2.dll
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\obj\Debug\net10.0\task2.pdb
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\obj\Debug\net10.0\task2.genruntimeconfig.cache
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task2\obj\Debug\net10.0\ref\task2.dll

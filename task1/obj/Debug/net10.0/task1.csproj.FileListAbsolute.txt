@@ -1,0 +1,15 @@
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\bin\Debug\net10.0\task1.exe
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\bin\Debug\net10.0\task1.deps.json
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\bin\Debug\net10.0\task1.runtimeconfig.json
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\bin\Debug\net10.0\task1.dll
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\bin\Debug\net10.0\task1.pdb
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\obj\Debug\net10.0\task1.GeneratedMSBuildEditorConfig.editorconfig
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\obj\Debug\net10.0\task1.AssemblyInfoInputs.cache
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\obj\Debug\net10.0\task1.AssemblyInfo.cs
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\obj\Debug\net10.0\task1.csproj.CoreCompileInputs.cache
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\obj\Debug\net10.0\task1.dll
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\obj\Debug\net10.0\refint\task1.dll
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\obj\Debug\net10.0\task1.pdb
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\obj\Debug\net10.0\task1.genruntimeconfig.cache
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\obj\Debug\net10.0\ref\task1.dll
+D:\MetaPrograming\C#Meta_Classwork\L08_test\cw\task1\bin\Debug\net10.0\coffee_machine_fsm.json

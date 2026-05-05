@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "WarehouseRobot": {
+      "commandName": "Project",
+      "commandLineArgs": "warehouse_robot_fsm.json events_warehouse_robot.json"
+    },
+    "SupportTicket": {
+      "commandName": "Project",
+      "commandLineArgs": "support_ticket_fsm.json events_support_ticket.json"
+    },
+    "PaymentRetry": {
+      "commandName": "Project",
+      "commandLineArgs": "payment_retry_fsm.json events_payment_retry.json"
+    }
+  }
+}

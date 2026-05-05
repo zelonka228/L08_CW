@@ -1,0 +1,21 @@
+{
+  "machineId": "AccessControlSystem",
+  "version": "1.0.0",
+  "states": ["Locked", "CardChecked", "AccessGranted", "AccessDenied", "Alarm"],
+  "events": ["ScanCard", "Validate", "Grant", "Deny", "Tamper", "Reset"],
+  "initial": "Locked",
+  "unknownPolicy": "fail-fast",
+  "transitions": [
+    { "from": "Locked", "event": "ScanCard", "to": "CardChecked" },
+    { "from": "CardChecked", "event": "Validate", "to": "CardChecked" },
+    { "from": "CardChecked", "event": "Grant", "to": "AccessGranted" },
+    { "from": "CardChecked", "event": "Deny", "to": "AccessDenied" },
+    { "from": "AccessGranted", "event": "Reset", "to": "Locked" },
+    { "from": "AccessDenied", "event": "Reset", "to": "Locked" },
+    { "from": "Locked", "event": "Tamper", "to": "Alarm" },
+    { "from": "CardChecked", "event": "Tamper", "to": "Alarm" },
+    { "from": "AccessGranted", "event": "Tamper", "to": "Alarm" },
+    { "from": "AccessDenied", "event": "Tamper", "to": "Alarm" },
+    { "from": "Alarm", "event": "Reset", "to": "Locked" }
+  ]
+}

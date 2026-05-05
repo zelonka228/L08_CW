@@ -1,0 +1,23 @@
+{
+  "machineId": "WarehouseRobot",
+  "version": "1.0.0",
+  "states": ["Idle", "MovingToShelf", "Picking", "MovingToDock", "Delivering", "Charging", "Error"],
+  "events": ["AssignOrder", "ArriveShelf", "PickItem", "ArriveDock", "DropOff", "LowBattery", "ChargeComplete", "Fault", "Reset"],
+  "initial": "Idle",
+  "unknownPolicy": "error-state",
+  "errorState": "Error",
+  "transitions": [
+    { "from": "Idle", "event": "AssignOrder", "to": "MovingToShelf" },
+    { "from": "MovingToShelf", "event": "ArriveShelf", "to": "Picking" },
+    { "from": "Picking", "event": "PickItem", "to": "MovingToDock" },
+    { "from": "MovingToDock", "event": "ArriveDock", "to": "Delivering" },
+    { "from": "Delivering", "event": "DropOff", "to": "Idle" },
+    { "from": "Idle", "event": "LowBattery", "to": "Charging" },
+    { "from": "Charging", "event": "ChargeComplete", "to": "Idle" },
+    { "from": "MovingToShelf", "event": "Fault", "to": "Error" },
+    { "from": "Picking", "event": "Fault", "to": "Error" },
+    { "from": "MovingToDock", "event": "Fault", "to": "Error" },
+    { "from": "Delivering", "event": "Fault", "to": "Error" },
+    { "from": "Error", "event": "Reset", "to": "Idle" }
+  ]
+}

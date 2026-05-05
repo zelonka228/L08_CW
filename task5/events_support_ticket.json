@@ -1,0 +1,4 @@
+{
+  "scenarioId": "support_ticket_escalation",
+  "events": ["Assign", "AskCustomer", "CustomerReply", "Escalate", "Resolve", "Close"]
+}

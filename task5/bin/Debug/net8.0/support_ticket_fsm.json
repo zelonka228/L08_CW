@@ -1,0 +1,19 @@
+{
+  "machineId": "SupportTicket",
+  "version": "1.0.0",
+  "states": ["New", "Assigned", "WaitingCustomer", "InProgress", "Resolved", "Closed", "Escalated"],
+  "events": ["Assign", "AskCustomer", "CustomerReply", "Resolve", "Close", "Escalate", "Reopen"],
+  "initial": "New",
+  "unknownPolicy": "self-loop",
+  "transitions": [
+    { "from": "New", "event": "Assign", "to": "Assigned" },
+    { "from": "Assigned", "event": "AskCustomer", "to": "WaitingCustomer" },
+    { "from": "WaitingCustomer", "event": "CustomerReply", "to": "InProgress" },
+    { "from": "Assigned", "event": "Escalate", "to": "Escalated" },
+    { "from": "InProgress", "event": "Escalate", "to": "Escalated" },
+    { "from": "Escalated", "event": "Resolve", "to": "Resolved" },
+    { "from": "InProgress", "event": "Resolve", "to": "Resolved" },
+    { "from": "Resolved", "event": "Close", "to": "Closed" },
+    { "from": "Closed", "event": "Reopen", "to": "Assigned" }
+  ]
+}

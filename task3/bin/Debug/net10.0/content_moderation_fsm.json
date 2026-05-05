@@ -1,0 +1,16 @@
+{
+  "machineId": "ContentModeration",
+  "version": "1.0.0",
+  "states": ["Draft", "Submitted", "UnderReview", "Approved", "Rejected", "Published"],
+  "events": ["Submit", "StartReview", "Approve", "Reject", "Publish", "Revise"],
+  "initial": "Draft",
+  "unknownPolicy": "fail-fast",
+  "transitions": [
+    { "from": "Draft", "event": "Submit", "to": "Submitted" },
+    { "from": "Submitted", "event": "StartReview", "to": "UnderReview" },
+    { "from": "UnderReview", "event": "Approve", "to": "Approved" },
+    { "from": "UnderReview", "event": "Reject", "to": "Rejected" },
+    { "from": "Approved", "event": "Publish", "to": "Published" },
+    { "from": "Rejected", "event": "Revise", "to": "UnderReview" }
+  ]
+}

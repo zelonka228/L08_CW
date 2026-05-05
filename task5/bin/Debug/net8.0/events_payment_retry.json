@@ -1,0 +1,4 @@
+{
+  "scenarioId": "payment_retry_then_success",
+  "events": ["Start", "Fail", "Retry", "Success"]
+}

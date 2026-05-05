@@ -1,0 +1,17 @@
+{
+  "machineId": "PaymentRetry",
+  "version": "1.0.0",
+  "states": ["Created", "Processing", "RetryScheduled", "Paid", "Failed", "Cancelled"],
+  "events": ["Start", "Success", "Fail", "Retry", "MaxRetries", "Cancel"],
+  "initial": "Created",
+  "unknownPolicy": "fail-fast",
+  "transitions": [
+    { "from": "Created", "event": "Start", "to": "Processing" },
+    { "from": "Processing", "event": "Success", "to": "Paid" },
+    { "from": "Processing", "event": "Fail", "to": "RetryScheduled" },
+    { "from": "RetryScheduled", "event": "Retry", "to": "Processing" },
+    { "from": "RetryScheduled", "event": "MaxRetries", "to": "Failed" },
+    { "from": "Created", "event": "Cancel", "to": "Cancelled" },
+    { "from": "RetryScheduled", "event": "Cancel", "to": "Cancelled" }
+  ]
+}

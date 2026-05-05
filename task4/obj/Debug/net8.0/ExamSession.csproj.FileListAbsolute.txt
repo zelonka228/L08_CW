@@ -1,0 +1,16 @@
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\bin\Debug\net8.0\exam_session_broken.json
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\bin\Debug\net8.0\exam_session_fixed.json
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\bin\Debug\net8.0\ExamSession.exe
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\bin\Debug\net8.0\ExamSession.deps.json
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\bin\Debug\net8.0\ExamSession.runtimeconfig.json
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\bin\Debug\net8.0\ExamSession.dll
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\bin\Debug\net8.0\ExamSession.pdb
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\obj\Debug\net8.0\ExamSession.GeneratedMSBuildEditorConfig.editorconfig
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\obj\Debug\net8.0\ExamSession.AssemblyInfoInputs.cache
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\obj\Debug\net8.0\ExamSession.AssemblyInfo.cs
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\obj\Debug\net8.0\ExamSession.csproj.CoreCompileInputs.cache
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\obj\Debug\net8.0\ExamSession.dll
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\obj\Debug\net8.0\refint\ExamSession.dll
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\obj\Debug\net8.0\ExamSession.pdb
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\obj\Debug\net8.0\ExamSession.genruntimeconfig.cache
+D:\MetaPrograming\C#Meta_Classwork\L08\task4\obj\Debug\net8.0\ref\ExamSession.dll

@@ -1,0 +1,16 @@
+{
+  "machineId": "ExamSessionFixed",
+  "version": "1.0.1",
+  "states": ["NotStarted", "InProgress", "Submitted", "Graded", "Cancelled", "Archived"],
+  "events": ["Start", "Submit", "Grade", "Cancel", "Reset", "Archive"],
+  "initial": "NotStarted",
+  "unknownPolicy": "fail-fast",
+  "transitions": [
+    { "from": "NotStarted", "event": "Start", "to": "InProgress" },
+    { "from": "InProgress", "event": "Submit", "to": "Submitted" },
+    { "from": "Submitted", "event": "Grade", "to": "Graded" },
+    { "from": "InProgress", "event": "Cancel", "to": "Cancelled" },
+    { "from": "Cancelled", "event": "Reset", "to": "NotStarted" },
+    { "from": "Graded", "event": "Archive", "to": "Archived" }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "scenarioId": "warehouse_robot_normal",
+  "events": ["AssignOrder", "ArriveShelf", "PickItem", "ArriveDock", "DropOff"]
+}
